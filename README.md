@@ -46,7 +46,7 @@ Alongside core systems and software engineering, I am pursuing a minor in **Mana
     </tr>
     <tr>
       <td width="28%"><strong>Academic Index</strong></td>
-      <td width="72%"><strong>CGPA: 9.61 / 10</strong> &middot; Minor in <em>Fundamentals of Accounting &amp; Finance</em> (SPJIMR)</td>
+      <td width="72%"><strong>CGPA: 9.61 / 10</strong> &middot; Minor in <em>Management</em> (SPJIMR)</td>
     </tr>
     <tr>
       <td width="28%"><strong>DSA &amp; Problem Solving</strong></td>
