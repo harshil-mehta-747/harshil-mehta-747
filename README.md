@@ -108,7 +108,7 @@ My applied machine learning work bridges competitive modeling, classical statist
         <ul>
           <li><strong>NVIDIA Deep Learning Institute:</strong> Getting Started with Deep Learning</li>
           <li><strong>HackerRank:</strong> SQL (Advanced)</li>
-          <li><strong>HackerRank:</strong> Problem Solving (Intermediate)</li>
+          <li><strong>AWS:</strong> Cloud Practitioner </li>
         </ul>
       </td>
     </tr>
