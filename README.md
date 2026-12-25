@@ -246,7 +246,7 @@ My applied machine learning work bridges competitive modeling, classical statist
   <img src="https://img.shields.io/badge/X-@theBogeyman747-222F25?style=for-the-badge&logo=x&logoColor=EEEDE3&labelColor=151D17&color=B97755" alt="X" />
 </a>
 <a href="https://www.instagram.com/stillh4rshil_747/">
-  <img src="https://img.shields.io/badge/INSTAGRAM-stillh4rshil__747-222F25?style=for-the-badge&logo=instagram&logoColor=EEEDE3&labelColor=151D17&color=82946A" alt="Instagram" />
+  <img src="https://img.shields.io/badge/INSTAGRAM-stillh4rshil__747-222F25?style=for-the-badge&logo=instagram&logoColor=EEEDE3&labelColor=151D17&color=3F5B45" alt="Instagram" />
 </a>
 <a href="mailto:mehtaharshil846@gmail.com">
   <img src="https://img.shields.io/badge/EMAIL-mehtaharshil846%40gmail.com-222F25?style=for-the-badge&logo=gmail&logoColor=EEEDE3&labelColor=151D17&color=C0C9A5" alt="Email" />
