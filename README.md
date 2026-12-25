@@ -26,9 +26,11 @@
 <!-- SECTION 2: ENGINEER PROFILE -->
 ## `01 // ENGINEER PROFILE`
 
-I am a Computer Engineering undergraduate at **Sardar Patel Institute of Technology (SPIT)** focused on building reliable software systems, applied AI pipelines, and full-stack engineering platforms. My work centers on combining deterministic software architecture with machine learning&mdash;designing bounded agentic workflows, multimodal document-processing engines, and data-intensive web applications that behave predictably under real-world constraints.
+I'm a Computer Engineering undergraduate at **Sardar Patel Institute of Technology (SPIT)** who enjoys building practical software solutions to real-world problems. I work across the full stack, connecting user-facing applications, backend services, APIs, and data layers to build complete, well-structured systems.
 
-Alongside core systems and software engineering, I am pursuing a minor in **Management** at **SPJIMR**, bringing analytical rigor from financial modeling and quantitative problem-solving into technical system design.
+I'm particularly interested in the intersection of **Software Engineering, System Design, and Artificial Intelligence** — understanding how components interact, making thoughtful architectural trade-offs, and integrating AI/ML where it adds meaningful value. I enjoy going beyond making software work to understanding how to make it efficient, reliable, and useful.
+
+Alongside engineering, I'm pursuing a **minor in Management at SPJIMR**, connecting technical problem-solving with a broader understanding of business and product needs.
 
 <!-- ANIMATED NATURE-INSPIRED SECTION DIVIDER -->
 <div align="center">
